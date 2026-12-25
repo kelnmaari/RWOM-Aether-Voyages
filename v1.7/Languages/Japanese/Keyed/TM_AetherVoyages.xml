@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>前線を観測</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>稼働中の惑星エーテル前線を読み取り、報酬サンプルを凝縮します（1日1回）。</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>星界コンパスを再調整中です（観測は1日1回）。</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>前線観測が完了しました（{0}、稼働前線: {1}）。マナ結晶のサンプルを凝縮しました。</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>前線観測（{0}）により「未知のアスペクト」の遺物を発見しました！</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>前線観測（{0}）により「封印された遺物」を発見しました！</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>局所レイライン状態: {0} • 稼働前線: {1}</TM_AV_Inspect>
+</LanguageData>

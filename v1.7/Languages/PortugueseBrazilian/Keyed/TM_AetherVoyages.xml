@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Sondar frentes</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Lê as frentes planetárias de Éter ativas e condensa uma amostra como recompensa (recarga diária).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>A bússola astral está recalibrando (1 sondagem por dia).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Sondagem de frentes concluída ({0}, {1} frentes ativas). Uma amostra de cristal de mana foi condensada.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>A sondagem de frentes ({0}) revelou uma relíquia de Aspecto Desconhecido!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>A sondagem de frentes ({0}) revelou uma Relíquia Selada!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Estado da linha ley local: {0} • Frentes ativas: {1}</TM_AV_Inspect>
+</LanguageData>

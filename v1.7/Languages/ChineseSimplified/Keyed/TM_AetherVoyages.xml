@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>勘测锋面</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>读取当前激活的行星以太锋面，并凝结一份样本奖励（每日冷却）。</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>星界罗盘正在重新校准（每日限勘测 1 次）。</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>锋面勘测完成（{0}，当前激活锋面：{1}）。已凝结一份魔力水晶样本。</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>锋面勘测（{0}）发现了一枚未知星相遗物！</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>锋面勘测（{0}）发现了一件封印遗物！</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>本地魔网状态：{0} • 激活锋面：{1}</TM_AV_Inspect>
+</LanguageData>

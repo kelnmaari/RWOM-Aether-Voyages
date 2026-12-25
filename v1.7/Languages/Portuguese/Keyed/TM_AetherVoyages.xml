@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Analisar frentes</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Lê as frentes planetárias de Éter ativas e condensa uma amostra de recompensa (recarga diária).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>A bússola astral está a recalibrar-se (1 análise por dia).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Análise de frentes concluída ({0}, {1} frentes ativas). Condensada uma amostra de cristal de mana.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>A análise de frentes ({0}) revelou uma relíquia de Aspeto Desconhecido!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>A análise de frentes ({0}) revelou uma Relíquia Selada!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Estado local da linha ley: {0} • Frentes ativas: {1}</TM_AV_Inspect>
+</LanguageData>

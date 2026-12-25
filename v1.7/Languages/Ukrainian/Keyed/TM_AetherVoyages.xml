@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Оглянути фронти</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Зчитати активні планетарні фронти ефіру й сконденсувати зразок як нагороду (перезарядка — 1 день).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>Астральний компас перекалібровується (1 сканування на день).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Огляд фронтів завершено ({0}, активних фронтів: {1}). Сконденсовано зразок кристалу мани.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>Огляд фронтів ({0}) виявив реліквію — Невідомий аспект!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>Огляд фронтів ({0}) виявив Запечатану реліквію!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Стан місцевої лейлінії: {0} • Активні фронти: {1}</TM_AV_Inspect>
+</LanguageData>

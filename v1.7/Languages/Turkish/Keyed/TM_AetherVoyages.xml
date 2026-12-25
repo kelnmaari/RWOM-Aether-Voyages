@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Cepheleri tara</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Etkin gezegensel Eter cephelerini oku ve bir örnek ödül yoğunlaştır (günlük bekleme süresi).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>Astral pusula yeniden kalibre ediliyor (günde 1 tarama).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Cephe taraması tamamlandı ({0}, {1} etkin cephe). Bir mana kristali örneği yoğunlaştırıldı.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>Cephe taraması ({0}) bir Bilinmeyen Aspekt yadigârı ortaya çıkardı!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>Cephe taraması ({0}) bir Mühürlü Yadigâr ortaya çıkardı!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Yerel ley hattı durumu: {0} • Etkin cepheler: {1}</TM_AV_Inspect>
+</LanguageData>

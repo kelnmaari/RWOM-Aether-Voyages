@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_FieldManaBeacon.label>野战魔力信标</TM_AV_FieldManaBeacon.label>
+  <TM_AV_FieldManaBeacon.description>适合远征携带的水晶信标。稳定半径 6.5 格内的以太密度，并平息狂野涌动。</TM_AV_FieldManaBeacon.description>
+  <TM_AV_AstralDirectionFinder.label>星界测向仪</TM_AV_AstralDirectionFinder.label>
+  <TM_AV_AstralDirectionFinder.description>追踪世界地图上激活的以太锋面，并可每日进行一次带奖励的勘测扫描。</TM_AV_AstralDirectionFinder.description>
+</LanguageData>

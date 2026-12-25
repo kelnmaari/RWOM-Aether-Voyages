@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_FieldManaBeacon.label>baliza de mana de campanha</TM_AV_FieldManaBeacon.label>
+  <TM_AV_FieldManaBeacon.description>Baliza cristalina portátil para expedições. Estabiliza a densidade de Éter e atenua surtos selvagens num raio de 6.5 células.</TM_AV_FieldManaBeacon.description>
+  <TM_AV_AstralDirectionFinder.label>localizador astral</TM_AV_AstralDirectionFinder.label>
+  <TM_AV_AstralDirectionFinder.description>Monitoriza frentes ativas de Éter no mapa-mundo e realiza análises diárias com recompensas.</TM_AV_AstralDirectionFinder.description>
+</LanguageData>

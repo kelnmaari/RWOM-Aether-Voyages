@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Explorar frentes</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Lee los frentes planetarios de éter activos y condensa una muestra de recompensa (enfriamiento diario).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>La brújula astral se está recalibrando (1 exploración por día).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Exploración de frentes completada ({0}, {1} frentes activos). Se condensó una muestra de cristal de maná.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>¡La exploración de frentes ({0}) descubrió una reliquia de Aspecto desconocido!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>¡La exploración de frentes ({0}) descubrió una reliquia sellada!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Estado de línea ley local: {0} • Frentes activos: {1}</TM_AV_Inspect>
+</LanguageData>
