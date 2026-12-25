@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AV_FieldManaBeacon</defName>
+    <label>field mana beacon</label>
+    <description>A portable brass-and-crystal caravan lantern that gently stabilizes local Aether density and suppresses Wild Surge turbulence within 6.5 tiles.</description>
+    <thingClass>TorannMagic.AetherVoyages.Building_FieldManaBeacon</thingClass>
+    <tickerType>Normal</tickerType>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories><li>BuildingsMisc</li></thingCategories>
+    <graphicData>
+      <texPath>Buildings/AetherVoyages/FieldManaBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.0,1.0)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>25</pathCost>
+    <fillPercent>0.3</fillPercent>
+    <statBases>
+      <MaxHitPoints>110</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Mass>4.5</Mass>
+      <Flammability>0.15</Flammability>
+    </statBases>
+    <costList>
+      <Steel>25</Steel>
+      <RawMagicyte>20</RawMagicyte>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <specialDisplayRadius>6.5</specialDisplayRadius>
+    <comps>
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(90,220,215,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AV_AstralDirectionFinder</defName>
+    <label>astral direction finder</label>
+    <description>A stone-and-brass circular armillary compass tracking active planetary Aether fronts. Run a daily leyline survey to recover condensed mana crystals and occasionally discover Unknown Aspects (Metamagic) or Sealed Relics (Aether Relics).</description>
+    <thingClass>TorannMagic.AetherVoyages.Building_AstralDirectionFinder</thingClass>
+    <size>(2,2)</size>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <graphicData>
+      <texPath>Buildings/AetherVoyages/AstralDirectionFinder</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.15,2.15)</drawSize>
+      <shadowData><volume>(1.7,0.4,1.7)</volume></shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>40</pathCost>
+    <fillPercent>0.45</fillPercent>
+    <statBases>
+      <MaxHitPoints>250</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0.1</Flammability>
+    </statBases>
+    <costList>
+      <BlocksMarble>50</BlocksMarble>
+      <Steel>50</Steel>
+      <TM_ManaCrystal_Pure>2</TM_ManaCrystal_Pure>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+  </ThingDef>
+</Defs>

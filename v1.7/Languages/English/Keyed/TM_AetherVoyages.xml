@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Survey fronts</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Read active planetary Aether fronts and condense a sample reward (daily cooldown).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>The astral compass is recalibrating (1 survey per day).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Front survey complete ({0}, {1} active fronts). Condensed a mana crystal sample.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>Front survey ({0}) uncovered an Unknown Aspect relic!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>Front survey ({0}) uncovered a Sealed Relic!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Local leyline state: {0} • Active fronts: {1}</TM_AV_Inspect>
+</LanguageData>

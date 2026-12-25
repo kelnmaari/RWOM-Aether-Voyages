@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AV_ScanLabel>Сканировать фронты</TM_AV_ScanLabel>
+  <TM_AV_ScanDesc>Считает активные планетарные фронты эфира и конденсирует кристалл-образец (раз в сутки).</TM_AV_ScanDesc>
+  <TM_AV_ScanCooldown>Астральный пеленгатор калибруется (1 сканирование в день).</TM_AV_ScanCooldown>
+  <TM_AV_SurveyComplete>Сканирование завершено ({0}, активных фронтов: {1}). Получен кристалл маны.</TM_AV_SurveyComplete>
+  <TM_AV_SurveyFoundAspect>Сканирование ({0}) выявило Неизвестный аспект!</TM_AV_SurveyFoundAspect>
+  <TM_AV_SurveyFoundRelic>Сканирование ({0}) выявило Запечатанную реликвию!</TM_AV_SurveyFoundRelic>
+  <TM_AV_Inspect>Состояние лейлинии: {0} • Активных фронтов: {1}</TM_AV_Inspect>
+</LanguageData>

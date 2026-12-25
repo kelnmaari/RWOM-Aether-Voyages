@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aether Voyages</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aethervoyages</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.metamagic</li>
+    <li>huginn.rwom.aetherrelics</li>
+  </loadAfter>
+  <description>[b]RWoM: Aether Voyages[/b] connects planetary Aether Currents and fronts to expeditions and field camping:
+[list]
+[*][b]Field Mana Beacon (1x1, minifyable)[/b]: portable caravan lantern that stabilizes local Aether density around your camp and suppresses wild surges.
+[*][b]Astral Direction Finder (2x2)[/b]: tracks active planetary fronts in [i]WorldComponent_AetherCurrents[/i] and prepares leyline storm surveys that yield mana crystals, plus optional bonuses from [b]RWoM: Metamagic[/b] (Unknown Aspect) and [b]RWoM: Aether Relics[/b] (Sealed Relic).
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>
