@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>锋面勘测（{0}）发现了一枚未知星相遗物！</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>锋面勘测（{0}）发现了一件封印遗物！</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>本地魔网状态：{0} • 激活锋面：{1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>野外采集</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>积累不稳定以太充能（1–4级）以获取递增奖励。可随时安全领取，或在3–4级冒狂野涌动风险。</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>领取采集 (T{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>安全领取第 {0} 级积累的全部奖励并重置信标充能。</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>野外魔力信标采集已达第 {0}/{1} 级！</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>野外魔力信标发生狂野涌动！未领取的采集充能已损失。</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>已领取第 {0} 级野外采集奖励！</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>采集等级：{0}/{1} • 下阶涌动风险：{2}%</TM_AV_HarvestInspect>
 </LanguageData>

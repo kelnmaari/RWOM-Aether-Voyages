@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>Огляд фронтів ({0}) виявив реліквію — Невідомий аспект!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>Огляд фронтів ({0}) виявив Запечатану реліквію!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Стан місцевої лейлінії: {0} • Активні фронти: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Польовий збір</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Накопичувати нестабільний заряд ефіру (рівні 1–4) заради зростаючих нагород. Можна забрати будь-коли або ризикнути викидом Дикого ефіру на 3–4 рівнях.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Забрати збір (T{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Безпечно забрати всі нагороди рівня {0} і скинути заряд маяка.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>Заряд польового маяка досяг рівня {0}/{1}!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>Польовий маяк розрядився Диким сплеском! Незібраний заряд втрачено.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>Отримано нагороди польового збору (рівень {0})!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Рівень збору: {0}/{1} • Ризик зриву далі: {2}%</TM_AV_HarvestInspect>
 </LanguageData>

@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>Cephe taraması ({0}) bir Bilinmeyen Aspekt yadigârı ortaya çıkardı!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>Cephe taraması ({0}) bir Mühürlü Yadigâr ortaya çıkardı!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Yerel ley hattı durumu: {0} • Etkin cepheler: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Saha hasadı</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Artan ödüller için kararsız eter yükü (1–4. kademe) biriktir. İstediğin zaman al veya 3–4. kademelerde vahşi boşalma riskini göze al.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Hasadı al (K{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Kademe {0} seviyesine kadarki tüm ödülleri güvenle al ve işaretçi yükünü sıfırla.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>Saha Mana İşaretçisi hasadı {0}/{1} kademesine ulaştı!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>Saha Mana İşaretçisi Vahşi Dalga boşalttı! Alınmayan yük kayboldu.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>Kademe {0} saha hasat ödülleri alındı!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Hasat kademesi: {0}/{1} • Sonraki risk: %{2}</TM_AV_HarvestInspect>
 </LanguageData>

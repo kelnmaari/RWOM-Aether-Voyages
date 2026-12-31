@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>前線観測（{0}）により「未知のアスペクト」の遺物を発見しました！</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>前線観測（{0}）により「封印された遺物」を発見しました！</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>局所レイライン状態: {0} • 稼働前線: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>現地採取</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>不安定なエーテル充電（1〜4段階）を貯めて報酬を増やす。いつでも安全に回収できるが、3〜4段階では暴走リスクがある。</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>採取物を回収 (T{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>段階 {0} までの報酬を安全に回収し、ビーコン充電をリセットする。</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>野外マナビーコンの採取段階が {0}/{1} に達した！</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>野外マナビーコンが暴走放電した！未回収の充電は失われた。</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>段階 {0} の現地採取報酬を回収した！</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>採取段階：{0}/{1} • 次の暴走危険：{2}%</TM_AV_HarvestInspect>
 </LanguageData>

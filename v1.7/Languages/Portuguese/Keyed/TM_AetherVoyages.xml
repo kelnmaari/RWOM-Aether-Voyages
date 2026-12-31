@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>A análise de frentes ({0}) revelou uma relíquia de Aspeto Desconhecido!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>A análise de frentes ({0}) revelou uma Relíquia Selada!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Estado local da linha ley: {0} • Frentes ativas: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Colheita de campo</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Acumula carga volátil de éter (níveis 1–4) para maiores recompensas. Reclama quando quiseres ou arrisca uma descarga selvagem nos níveis 3–4.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Reclamar colheita (N{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Assegura as recompensas acumuladas até ao nível {0} e reinicia a carga.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>A colheita do farol atingiu o nível {0}/{1}!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>O farol libertou uma Onda Selvagem! A carga acumulada perdeu-se.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>Recompensas de colheita de nível {0} obtidas!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Nível de colheita: {0}/{1} • Risco seguinte: {2}%</TM_AV_HarvestInspect>
 </LanguageData>

@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>Front survey ({0}) uncovered an Unknown Aspect relic!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>Front survey ({0}) uncovered a Sealed Relic!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Local leyline state: {0} • Active fronts: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Field harvest</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Build up volatile Aether charge (tiers 1–4) for escalating rewards. Claim safely at any tier, or risk a Wild Surge discharge at tiers 3–4.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Claim harvest (T{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Safely bank all rewards accumulated up to tier {0} and reset the beacon charge.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>Field Mana Beacon harvest reached tier {0}/{1}!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>Field Mana Beacon discharged a Wild Surge! Unbanked harvest charge was lost.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>Claimed tier {0} field harvest rewards!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Harvest tier: {0}/{1} • Next surge risk: {2}%</TM_AV_HarvestInspect>
 </LanguageData>

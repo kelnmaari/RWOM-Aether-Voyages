@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>Сканирование ({0}) выявило Неизвестный аспект!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>Сканирование ({0}) выявило Запечатанную реликвию!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Состояние лейлинии: {0} • Активных фронтов: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Полевой сбор</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Накапливать нестабильный заряд эфира (уровни 1–4) ради растущих наград. Можно забрать в любой момент или рискнуть выбросом Дикого эфира на 3–4 уровнях.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Забрать сбор (T{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Безопасно забрать все награды уровня {0} и сбросить заряд маяка.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>Заряд полевого маяка достиг уровня {0}/{1}!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>Полевой маяк разрядился Диким всплеском! Несобранный заряд потерян.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>Получены награды полевого сбора (уровень {0})!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Уровень сбора: {0}/{1} • Риск срыва далее: {2}%</TM_AV_HarvestInspect>
 </LanguageData>

@@ -7,4 +7,12 @@
   <TM_AV_SurveyFoundAspect>¡La exploración de frentes ({0}) descubrió una reliquia de Aspecto desconocido!</TM_AV_SurveyFoundAspect>
   <TM_AV_SurveyFoundRelic>¡La exploración de frentes ({0}) descubrió una reliquia sellada!</TM_AV_SurveyFoundRelic>
   <TM_AV_Inspect>Estado de línea ley local: {0} • Frentes activos: {1}</TM_AV_Inspect>
+  <TM_AV_HarvestToggleLabel>Cosecha de campo</TM_AV_HarvestToggleLabel>
+  <TM_AV_HarvestToggleDesc>Acumula carga volátil de éter (niveles 1–4) para mayores recompensas. Reclámala en cualquier momento o arriesga una descarga salvaje en los niveles 3–4.</TM_AV_HarvestToggleDesc>
+  <TM_AV_HarvestClaimLabel>Reclamar cosecha (N{0})</TM_AV_HarvestClaimLabel>
+  <TM_AV_HarvestClaimDesc>Asegura las recompensas acumuladas hasta el nivel {0} y reinicia la carga.</TM_AV_HarvestClaimDesc>
+  <TM_AV_HarvestTierUp>¡La cosecha de la baliza alcanzó el nivel {0}/{1}!</TM_AV_HarvestTierUp>
+  <TM_AV_HarvestSurge>¡La baliza liberó una Oleada Salvaje! Se perdió la carga acumulada.</TM_AV_HarvestSurge>
+  <TM_AV_HarvestClaimed>¡Recompensas de cosecha de nivel {0} obtenidas!</TM_AV_HarvestClaimed>
+  <TM_AV_HarvestInspect>Nivel de cosecha: {0}/{1} • Riesgo siguiente: {2}%</TM_AV_HarvestInspect>
 </LanguageData>
